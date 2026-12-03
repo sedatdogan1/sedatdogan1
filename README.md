@@ -111,9 +111,9 @@ Building an integrated commerce ecosystem designed to simplify and streamline on
 
 ## GitHub Statistics
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=sedatdogan1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=sedatdogan1&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sedatdogan1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=sedatdogan1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sedatdogan1&theme=tokyonight&hide_border=true)
 
